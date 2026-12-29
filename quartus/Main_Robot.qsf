@@ -1,0 +1,175 @@
+# Copyright (C) 1991-2007 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+
+
+# The default values for assignments are stored in the file
+#		Main_Robot_assignment_defaults.qdf
+# If this file doesn't exist, and for assignments not listed, see file
+#		assignment_defaults.qdf
+
+# Altera recommends that you do not modify this file. This
+# file is updated automatically by the Quartus II software
+# and any changes you make may be lost or overwritten.
+
+
+set_global_assignment -name FAMILY "MAX II"
+set_global_assignment -name DEVICE EPM240T100C5
+set_global_assignment -name TOP_LEVEL_ENTITY Main
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "7.2 SP3"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "09:21:20  MARCH 09, 2020"
+set_global_assignment -name LAST_QUARTUS_VERSION 8.1
+set_global_assignment -name USE_GENERATED_PHYSICAL_CONSTRAINTS OFF -section_id eda_palace
+set_global_assignment -name MAXII_OPTIMIZATION_TECHNIQUE AREA
+set_global_assignment -name DEVICE_FILTER_PACKAGE TQFP
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 100
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 5
+set_location_assignment PIN_27 -to Button_1
+set_instance_assignment -name IO_STANDARD "3.3V SCHMITT TRIGGER INPUT" -to Button_1
+set_location_assignment PIN_28 -to Button_2
+set_instance_assignment -name IO_STANDARD "3.3V SCHMITT TRIGGER INPUT" -to Button_2
+set_location_assignment PIN_51 -to CDS_Cell
+set_instance_assignment -name IO_STANDARD "3.3V SCHMITT TRIGGER INPUT" -to CDS_Cell
+set_location_assignment PIN_44 -to Digit_1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Digit_1
+set_location_assignment PIN_43 -to Digit_2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Digit_2
+set_location_assignment PIN_35 -to Digit_4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Digit_4
+set_location_assignment PIN_67 -to Dip[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Dip[2]
+set_location_assignment PIN_69 -to Dip[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Dip[1]
+set_location_assignment PIN_71 -to Dip[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Dip[0]
+set_location_assignment PIN_48 -to Front_IR_Sensor
+set_location_assignment PIN_50 -to Left_IR_Sensor
+set_location_assignment PIN_30 -to Left_Servo
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Left_Servo
+set_location_assignment PIN_49 -to Right_IR_Sensor
+set_location_assignment PIN_33 -to Right_Servo
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Right_Servo
+set_location_assignment PIN_37 -to Seg_A
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_A
+set_location_assignment PIN_47 -to Seg_B
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_B
+set_location_assignment PIN_40 -to Seg_C
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_C
+set_location_assignment PIN_38 -to Seg_Colon
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_Colon
+set_location_assignment PIN_36 -to Seg_D
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_D
+set_location_assignment PIN_34 -to Seg_E
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_E
+set_location_assignment PIN_39 -to Seg_F
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_F
+set_location_assignment PIN_42 -to Seg_G
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Seg_G
+set_location_assignment PIN_29 -to Spare_Servo
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Spare_Servo
+set_location_assignment PIN_64 -to Clk_50MHZ
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Clk_50MHZ
+set_location_assignment PIN_1 -to MotorA1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MotorA1
+set_location_assignment PIN_3 -to MotorA2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MotorA2
+set_location_assignment PIN_5 -to MotorB1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MotorB1
+set_location_assignment PIN_7 -to MotorB2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MotorB2
+set_location_assignment PIN_21 -to Back_Left_IR_Sensor
+set_location_assignment PIN_19 -to Back_RIght_IR_Sensor
+set_location_assignment PIN_17 -to Hall_Effect
+set_location_assignment PIN_66 -to LED_Center
+set_location_assignment PIN_62 -to LED_Left
+set_location_assignment PIN_68 -to LED_Right
+set_location_assignment PIN_91 -to Speaker_A
+set_location_assignment PIN_85 -to Speaker_B
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_location_assignment PIN_41 -to Digit_3
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to Button_1
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to Button_2
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to Dip[2]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to Dip[1]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to Dip[0]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR OFF -to CDS_Cell
+set_global_assignment -name LL_ROOT_REGION ON -section_id "Root Region"
+set_global_assignment -name LL_MEMBER_STATE LOCKED -section_id "Root Region"
+set_global_assignment -name BDF_FILE 2BitMux.bdf
+set_global_assignment -name BDF_FILE 3BitMux.bdf
+set_global_assignment -name SOURCE_FILE IR_Shift.cmp
+set_global_assignment -name AHDL_FILE IR_Shift.tdf
+set_global_assignment -name SOURCE_FILE lpm_dff0.cmp
+set_global_assignment -name AHDL_FILE lpm_dff0.tdf
+set_global_assignment -name SOURCE_FILE lpm_mux3.cmp
+set_global_assignment -name AHDL_FILE lpm_mux3.tdf
+set_global_assignment -name BDF_FILE MotorController.bdf
+set_global_assignment -name SOURCE_FILE lpm_counter0.cmp
+set_global_assignment -name QIP_FILE lpm_counter0.qip
+set_global_assignment -name SOURCE_FILE lpm_counter1.cmp
+set_global_assignment -name QIP_FILE lpm_counter1.qip
+set_global_assignment -name AHDL_FILE lpm_counter1.tdf
+set_global_assignment -name QIP_FILE lpm_counter2.qip
+set_global_assignment -name AHDL_FILE lpm_counter2.tdf
+set_global_assignment -name SOURCE_FILE lpm_mux0.cmp
+set_global_assignment -name QIP_FILE lpm_mux0.qip
+set_global_assignment -name AHDL_FILE lpm_mux0.tdf
+set_global_assignment -name SOURCE_FILE lpm_mux1.cmp
+set_global_assignment -name QIP_FILE lpm_mux1.qip
+set_global_assignment -name AHDL_FILE lpm_mux1.tdf
+set_global_assignment -name SOURCE_FILE lpm_mux2.cmp
+set_global_assignment -name QIP_FILE lpm_mux2.qip
+set_global_assignment -name AHDL_FILE lpm_mux2.tdf
+set_global_assignment -name BDF_FILE MusicSynth.bdf
+set_global_assignment -name SOURCE_FILE NoteCounter.cmp
+set_global_assignment -name QIP_FILE NoteCounter.qip
+set_global_assignment -name AHDL_FILE NoteCounter.tdf
+set_global_assignment -name SOURCE_FILE NoteDur.cmp
+set_global_assignment -name QIP_FILE NoteDur.qip
+set_global_assignment -name AHDL_FILE NoteDur.tdf
+set_global_assignment -name SOURCE_FILE NoteFreq.cmp
+set_global_assignment -name QIP_FILE NoteFreq.qip
+set_global_assignment -name AHDL_FILE NoteFreq.tdf
+set_global_assignment -name SOURCE_FILE OctMux.cmp
+set_global_assignment -name QIP_FILE OctMux.qip
+set_global_assignment -name AHDL_FILE OctMux.tdf
+set_global_assignment -name QIP_FILE RestCompare.qip
+set_global_assignment -name AHDL_FILE RestCompare.tdf
+set_global_assignment -name BDF_FILE Servo_Control.bdf
+set_global_assignment -name VHDL_FILE Servo_ROM.vhd
+set_global_assignment -name BDF_FILE Motor_Control.bdf
+set_global_assignment -name BSF_FILE NoteFreq.bsf
+set_global_assignment -name AHDL_FILE Big_Count.tdf
+set_global_assignment -name AHDL_FILE decode2to4.tdf
+set_global_assignment -name AHDL_FILE Display_Count.tdf
+set_global_assignment -name AHDL_FILE Display_mux.tdf
+set_global_assignment -name VHDL_FILE Duration_ROM.vhd
+set_global_assignment -name VHDL_FILE lpm_counter0.vhd
+set_global_assignment -name AHDL_FILE Motor_mux.tdf
+set_global_assignment -name AHDL_FILE mux4to1.tdf
+set_global_assignment -name AHDL_FILE mux_2to1.tdf
+set_global_assignment -name VHDL_FILE Notes.vhd
+set_global_assignment -name VHDL_FILE Seven_Seg_Driver.vhd
+set_global_assignment -name VHDL_FILE Song_ROM.vhd
+set_global_assignment -name BDF_FILE Main.bdf
+set_global_assignment -name BDF_FILE IR_Sensor.bdf
+set_global_assignment -name QIP_FILE IR_Shift.qip
+set_global_assignment -name QIP_FILE lpm_dff0.qip
+set_global_assignment -name QIP_FILE lpm_mux3.qip
+set_global_assignment -name VHDL_FILE WallFollowing.vhd
+set_global_assignment -name VHDL_FILE MasterStateMachine.vhd
+set_global_assignment -name QIP_FILE lpm_mux4.qip
+set_global_assignment -name QIP_FILE lpm_mux5.qip
+set_global_assignment -name QIP_FILE lpm_mux6.qip
+set_global_assignment -name QIP_FILE "CDFILT.qip"
+set_global_assignment -name BDF_FILE CDSFILTTHINGY.bdf

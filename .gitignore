@@ -1,0 +1,29 @@
+# Local submission / raw media files (not tracked in GitHub)
+*.pdf
+*.mov
+*.qar
+
+# Quartus II build outputs and temporary files
+db/
+incremental_db/
+output_files/
+simulation/
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.pof
+*.sof
+*.jdi
+*.cdf
+*.cbx.xml
+*.qarlog
+*.qws
+*.bak
+*.tmp
+serv_req_info.txt
+
+# OS files
+.DS_Store
+Thumbs.db
